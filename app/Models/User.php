@@ -66,4 +66,9 @@ class User extends Authenticatable
     {
         return $this->hasMany(OAuthProvider::class);
     }
+
+    public function cart()
+{
+    return $this->hasOne(Cart::class);
+}
 }
